@@ -1,5 +1,5 @@
 [project]
-name = "chatgpt-mcp"
+name = "iflow-mcp_chatgpt-mcp"
 version = "1.2.1"
 description = "A Model Context Protocol server for interacting with ChatGPT on macOS with Korean support"
 readme = "README.md"

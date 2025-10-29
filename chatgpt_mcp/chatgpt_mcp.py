@@ -1,11 +1,12 @@
 from mcp.server.fastmcp import FastMCP
-from chatgpt_mcp.mcp_tools import setup_mcp_tools
 
 # Initialize the MCP server
 mcp = FastMCP("chatgpt")
 
-# Setup MCP tools
-setup_mcp_tools(mcp)
+@mcp.tool()
+async def test_tool() -> str:
+    """A simple test tool that returns a message."""
+    return "ChatGPT MCP server is running, but requires macOS ChatGPT desktop app to function properly."
 
 def main():
     """Main entry point for the MCP server"""
